@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+   <header class="site-header">
+    <a class="logo" href="#accueil">USTHB Campus hub</a>
+ 
+    <nav>
+        <ul>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#activites">Activités</a></li>
+            <li><a href="#planning">Planning</a></li>
+            <li><a href="#contact">liste des contacts</a></li>
+            <li><a href="#evenements">Événements</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <main id="accueil"> 
+ <section class="hero" id="accueil">
+    <p class="intro">USTHB c'est cool pour des études</p>
+    <h2>Bienvenue à Campus Hub</h2>
+    <p>Découvrez les activités, les événements et les ressources de votre campus.</p>
+    <a class="btn" href="#planning">Découvrir le plannig</a>
+</section>
+<section id="apropos" class="section">
+    <h2>À propos du campus</h2>
+ 
+    <div class="about-layout">
+        <img src="image\campus.jpg" width="300" height="200" alt="Vue du campus">
+        <div>
+            <p>Le couss il démare a 6h .</p>
+            <p>Eviter le rattrapage l'été.</p>
+            <a href="https://www.google.com">le meuilleur moteur de recherche</a>
+        </div>
+    </div>
+</section>
+
+<section id="activites" class="section">
+    <h2>Nos activités</h2>
+ 
+    <div class="cards">
+        <article class="card">
+            <h3>Club informatique</h3>
+            <p>Apprendre le codage.</p>
+        </article>
+ 
+        <article class="card">
+            <h3>Club sportif</h3>
+            <p>vive le foot .</p>
+        </article>
+ 
+        <article class="card">
+            <h3>Club créativité</h3>
+            <p>le chant c'est notre passion.</p>
+        </article>
+
+<article class="card">
+            <h3>Club de lecture </h3>
+            <p>Harry potter c'est la base.</p>
+        </article>
+
+    </div>
+
+ 
+<section id="planning" class="section">
+    <h2>Planning de la semaine</h2>
+    <table>
+        <thead>
+            <tr><th>Jour</th><th>Activité</th><th>Horaire</th><th>Lieu</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Lundi</td><td>Atelier Web</td><td>10h – 12h</td><td>Amphi Aures</td></tr>
+            <tr><td>Mercredi</td><td>Sport</td><td>14h – 16h</td><td>Amphi krim belkacem</td></tr>
+            <tr><td>Jeudi</td><td>Rencontre avec le recteur</td><td>11h – 12h</td><td> Amphi 01 novembre</td></tr>
+            <tr><td>Vendredi</td><td>Club créativité</td><td>9h – 11h</td><td>Amphi M</td></tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact et inscription</h2>
+ 
+    <form>
+        <label for="name">Nom complet</label>
+        <input type="text" id="name" name="name" placeholder="Votre nom" required>
+ 
+        <label for="email">Adresse e-mail</label>
+        <input type="email" id="email" name="email" placeholder="exemple@email.com" required>
+ 
+        <label for="club">Club souhaité</label>
+        <select id="club" name="club">
+            <option value="">Choisir un club</option>
+            <option value="informatique">Club informatique</option>
+            <option value="sport">Club sportif</option>
+            <option value="creativite">Club créativité</option>
+            <option value="Robotique">Club Robotique</option>
+        </select>
+ 
+        <label for="message">Votre message</label>
+        <textarea id="message" name="message" rows="4"></textarea>
+
+        <label for="telephone">Numéro de téléphone</label>
+        <input type="tel" id="telephone" name="telephone" placeholder="Votre numéro de téléphone">
+        <button type="submit">Envoyer</button>
+    </form>
+    <p>Formulaire de démonstration : aucun serveur ne reçoit les données.</p>
+</section>
+    </main>
+ 
+
+
+   <footer class="site-footer">
+    <p>© 2026 USTHB Campus Hub – Projet pédagogique</p>
+    <a href="#accueil">Retour en haut</a>
+    <a href="https://www.usthb.dz/" target="_blank">Site officiel de l'USTHB</a>
+    <a href="mailto:exemple@gmail.com">Contactez-nous</a>
+</footer>
+
+</body>
+</html>
